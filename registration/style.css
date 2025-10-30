@@ -1,0 +1,79 @@
+.block {
+    width: 400px;
+    height: 500px;
+    background-color: rgb(62, 62, 106);
+    margin: auto;
+    border-radius: 20px;
+}
+
+.regis {
+
+    color: chartreuse;
+    padding-top: 20px;
+    padding-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.int {
+    padding: 10px 95px;
+    margin-left: 20px;
+    outline: none;
+    border: 2px solid rgb(27, 26, 30);
+    border-radius: 10px;
+}
+
+input[placeholder="e - mail"]::placeholder {
+    padding-left: 50px;
+    color: rgb(92, 85, 85);
+    font-weight: bold;
+
+
+}
+
+.int2 {
+    padding: 10px 95px;
+    margin-left: 20px;
+    outline: none;
+    border: 2px solid rgb(27, 26, 30);
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.int3 {
+    padding: 10px 95px;
+    margin-left: 20px;
+    outline: none;
+    border: 2px solid rgb(27, 26, 30);
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+input[placeholder="password"]::placeholder {
+    padding-left: 50px;
+    color: rgb(92, 85, 85);
+    font-weight: bold;
+}
+
+
+input[placeholder="confirm password"]::placeholder {
+    padding-left: 20px;
+    color: rgb(92, 85, 85);
+    font-weight: bold;
+
+}
+
+.btn {
+    width: 360px;
+    height: 40px;
+    margin-left: 20px;
+    margin-top: 40px;
+    border: 2px solid rgb(27, 26, 30);
+    border-radius: 10px;
+    border: none;
+}
+.btn{
+    background-color: chartreuse;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    font-weight: 600;
+}
